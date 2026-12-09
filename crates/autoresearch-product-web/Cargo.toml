@@ -7,11 +7,15 @@ rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+publish = false
 
 [dependencies]
-autoresearch-core = { path = "../autoresearch-core" }
-autoresearch-config = { path = "../autoresearch-config" }
-autoresearch-evaluator = { path = "../autoresearch-evaluator" }
+autoresearch-core.workspace = true
+autoresearch-config.workspace = true
+autoresearch-evaluator.workspace = true
 headless_chrome = { version = "1.0.21", default-features = false, features = ["offline"] }
 serde.workspace = true
 serde_json.workspace = true

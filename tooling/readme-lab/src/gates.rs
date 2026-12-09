@@ -670,7 +670,7 @@ fn cargo_run_target(args: &[String], config: &Config) -> Target {
     }
     let forwarded = forwarded.to_vec();
     match (bin.as_deref(), package.as_deref()) {
-        (Some("autoresearch"), _) | (None, Some("autoresearch-cli")) => Target::Cli(forwarded),
+        (Some("autoresearch"), _) | (None, Some("autoresearch-rs")) => Target::Cli(forwarded),
         (Some(name), _) if name.starts_with("autoresearch-") => {
             Target::Binary(name.to_owned(), forwarded)
         }
@@ -704,7 +704,7 @@ fn incomplete(kind: ErrorKind) -> bool {
 
 fn try_cli(args: &[String]) -> Result<(), (ErrorKind, String)> {
     let argv = std::iter::once("autoresearch".to_owned()).chain(args.iter().cloned());
-    autoresearch_cli::Cli::try_parse_from(argv)
+    autoresearch_rs::Cli::try_parse_from(argv)
         .map(|_| ())
         .map_err(|error| {
             let message = error

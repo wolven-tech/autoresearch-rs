@@ -20,8 +20,20 @@ rust-version = "1.97"
 authors = ["Wolven Tech"]
 license = "MIT"
 repository = "https://github.com/wolven-tech/autoresearch-rs"
+homepage = "https://github.com/wolven-tech/autoresearch-rs"
+keywords = ["autoresearch", "experiments", "evaluation", "agents", "git"]
+categories = ["command-line-utilities", "development-tools"]
 
 [workspace.dependencies]
+# Internal crates carry a version so `cargo publish` can rewrite the path into a
+# registry requirement; bump it with `workspace.package.version`.
+autoresearch-config = { path = "crates/autoresearch-config", version = "0.1.0" }
+autoresearch-core = { path = "crates/autoresearch-core", version = "0.1.0" }
+autoresearch-evaluator = { path = "crates/autoresearch-evaluator", version = "0.1.0" }
+autoresearch-git = { path = "crates/autoresearch-git", version = "0.1.0" }
+autoresearch-market = { path = "crates/autoresearch-market", version = "0.1.0" }
+autoresearch-report = { path = "crates/autoresearch-report", version = "0.1.0" }
+autoresearch-runner = { path = "crates/autoresearch-runner", version = "0.1.0" }
 clap = { version = "4.5.51", features = ["derive"] }
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.145"

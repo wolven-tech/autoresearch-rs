@@ -1,17 +1,21 @@
 [package]
 name = "autoresearch-runner"
+description = "Provider-neutral orchestration for frozen autoresearch runs"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
 
 [dependencies]
-autoresearch-config = { path = "../autoresearch-config" }
-autoresearch-core = { path = "../autoresearch-core" }
-autoresearch-evaluator = { path = "../autoresearch-evaluator" }
-autoresearch-git = { path = "../autoresearch-git" }
+autoresearch-config.workspace = true
+autoresearch-core.workspace = true
+autoresearch-evaluator.workspace = true
+autoresearch-git.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 sha2.workspace = true

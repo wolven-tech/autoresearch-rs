@@ -7,6 +7,9 @@ rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
 
 [dependencies]
 serde.workspace = true
@@ -16,7 +19,7 @@ thiserror.workspace = true
 url = "2.5.8"
 
 [dev-dependencies]
-autoresearch-core = { path = "../autoresearch-core" }
+autoresearch-core.workspace = true
 
 [lints]
 workspace = true
