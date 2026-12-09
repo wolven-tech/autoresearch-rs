@@ -1,7 +1,14 @@
 # autoresearch-rs on crates.io
 
-Status: draft. Publish only after `cargo install autoresearch-rs` works from
-crates.io on a clean machine.
+Status: published on 2026-12-09, after `autoresearch-rs` 0.1.1 was live on
+crates.io.
+
+- [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7536453852640972804/)
+- [X thread](https://x.com/ddonprogramming/status/2130688418174927277) (five posts)
+
+Neither platform renders Markdown: the LinkedIn post shows its backticks
+literally, and the X thread drops some of them. LinkedIn showed no preview card
+for the repository link; the last X post has one.
 
 Audience: Rust developers and technical founders who found Karpathy's
 autoresearch and want the loop outside model training. Voice: personal founder
