@@ -18,6 +18,16 @@ If you have an older Rust version, upgrade:
 rustup update
 ```
 
+## Install from crates.io
+
+```bash
+cargo install autoresearch-rs
+```
+
+The crate is `autoresearch-rs`; the binary it installs is `autoresearch`. The unrelated [`autoresearch`](https://crates.io/crates/autoresearch) crate on crates.io installs a binary with the same name, so Cargo refuses to install either while the other is present. Remove it first with `cargo uninstall autoresearch`.
+
+The crates.io package contains the CLI and the libraries it needs. The browser evaluators in `crates/autoresearch-product-web` and the Candle training fixture are not published; build from source to use them.
+
 ## Build from source
 
 Clone the repository:
@@ -30,7 +40,7 @@ cd autoresearch-rs
 Build the CLI:
 
 ```bash
-cargo build --release -p autoresearch-cli
+cargo build --release -p autoresearch-rs
 ```
 
 The binary is at `target/release/autoresearch`.

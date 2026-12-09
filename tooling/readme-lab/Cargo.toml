@@ -15,7 +15,7 @@ name = "readme-lab"
 path = "src/main.rs"
 
 [dependencies]
-autoresearch-cli = { path = "../../apps/autoresearch-cli" }
+autoresearch-rs = { path = "../../apps/autoresearch-cli" }
 autoresearch-config = { path = "../../crates/autoresearch-config" }
 autoresearch-core = { path = "../../crates/autoresearch-core" }
 autoresearch-evaluator = { path = "../../crates/autoresearch-evaluator" }

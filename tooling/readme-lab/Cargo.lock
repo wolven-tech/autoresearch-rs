@@ -62,22 +62,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "autoresearch-cli"
-version = "0.1.0"
-dependencies = [
- "autoresearch-config",
- "autoresearch-core",
- "autoresearch-evaluator",
- "autoresearch-market",
- "autoresearch-report",
- "autoresearch-runner",
- "clap",
- "serde",
- "serde_json",
- "thiserror",
-]
-
-[[package]]
 name = "autoresearch-config"
 version = "0.1.0"
 dependencies = [
@@ -143,6 +127,22 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "thiserror",
+]
+
+[[package]]
+name = "autoresearch-rs"
+version = "0.1.0"
+dependencies = [
+ "autoresearch-config",
+ "autoresearch-core",
+ "autoresearch-evaluator",
+ "autoresearch-market",
+ "autoresearch-report",
+ "autoresearch-runner",
+ "clap",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
@@ -485,10 +485,10 @@ dependencies = [
 name = "readme-lab"
 version = "0.1.0"
 dependencies = [
- "autoresearch-cli",
  "autoresearch-config",
  "autoresearch-core",
  "autoresearch-evaluator",
+ "autoresearch-rs",
  "clap",
  "regex",
  "serde",

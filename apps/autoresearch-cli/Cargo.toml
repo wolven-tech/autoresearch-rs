@@ -1,24 +1,28 @@
 [package]
-name = "autoresearch-cli"
-description = "Command-line interface for safe repository experiments"
+name = "autoresearch-rs"
+description = "Measured improvement loops in Rust: frozen gates, one candidate per Git worktree, a journaled keep or discard"
+readme = "../../README.md"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
 
 [[bin]]
 name = "autoresearch"
 path = "src/main.rs"
 
 [dependencies]
-autoresearch-config = { path = "../../crates/autoresearch-config" }
-autoresearch-core = { path = "../../crates/autoresearch-core" }
-autoresearch-evaluator = { path = "../../crates/autoresearch-evaluator" }
-autoresearch-market = { path = "../../crates/autoresearch-market" }
-autoresearch-report = { path = "../../crates/autoresearch-report" }
-autoresearch-runner = { path = "../../crates/autoresearch-runner" }
+autoresearch-config.workspace = true
+autoresearch-core.workspace = true
+autoresearch-evaluator.workspace = true
+autoresearch-market.workspace = true
+autoresearch-report.workspace = true
+autoresearch-runner.workspace = true
 clap.workspace = true
 serde.workspace = true
 serde_json.workspace = true
